@@ -1,9 +1,9 @@
 # INSTALLAZIONE IN SUBDIRECTORY
 
 ## PRE REQUISITI
-PHP 8.2
-APACHE
-MYSQL
+* PHP 8.2 con memory_limit impostato su 600M
+* APACHE
+* MYSQL
 
 ## PROCEDURA
 
