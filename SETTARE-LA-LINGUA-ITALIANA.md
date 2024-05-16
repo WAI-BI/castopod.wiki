@@ -25,3 +25,7 @@ Modificare il file: app/Config/App.php
      */
     public bool $negotiateLocale = false;
 ```
+
+Pulire poi la cache del portale:
+
+`php spark cache:clear`
