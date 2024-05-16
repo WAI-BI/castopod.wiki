@@ -244,3 +244,7 @@ cache.handler="file"
 # restapi.basicAuthPassword=password
 # restapi.basicAuth=true
 ```
+
+* Nella cartella public potrebbero mancare anche le cartelle images e icons in questo caso prenderle dal pacchetto zip in allegato:
+
+[public.zip](https://github.com/WAI-BI/castopod/files/15332536/public.zip)
