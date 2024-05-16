@@ -3,3 +3,7 @@
 Ricordarsi ovviamente di creare e personalizzare il file di configurazione di phpunit:
 
 `phpunit.xml`
+
+Lanciare il comando composer per vedere se tutto è corretto a livello formale: 
+
+`composer style`
